@@ -1,0 +1,19 @@
+{
+  "name": "eastscape-tools",
+  "version": "0.1.0",
+  "description": "Development tools extracted from a private browser game: map editor, balance detectors, headless capture, boot check, module parse check, asset audit.",
+  "private": true,
+  "repository": "github:jakelambertseo/eastscape-tools",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node tools/map-editor/example/edit-list.test.mjs && node tools/balance-detectors/detectors.test.mjs && node tools/boot-check/example/run-example.mjs && node tools/module-check/module-check.mjs tools && node tools/capture/example/run-example.mjs"
+  },
+  "devDependencies": {
+    "happy-dom": "^15.0.0"
+  },
+  "optionalDependencies": {
+    "sharp": "^0.33.0"
+  }
+}

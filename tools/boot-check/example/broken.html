@@ -1,0 +1,7 @@
+<!doctype html><meta charset="utf-8"><title>broken page</title>
+<canvas id="screen" width="320" height="200"></canvas>
+<script type="module">
+import { MONSTERS, questEngine } from "/js/rules.js?v=1";
+// the quest engine "changed shape" (quests became an object); this old read still expects an array and throws at start
+const first = questEngine.quests.questList[0].id;
+</script>

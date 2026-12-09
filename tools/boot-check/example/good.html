@@ -1,0 +1,10 @@
+<!doctype html><meta charset="utf-8"><title>good page</title>
+<canvas id="screen" width="320" height="200"></canvas>
+<script type="module">
+import { MONSTERS, questEngine } from "/js/rules.js?v=1";
+const ctx = document.getElementById("screen").getContext("2d");
+ctx.fillRect(0, 0, 10, 10);
+const ws = new WebSocket("ws://example.invalid/");
+console.log("page started with", Object.keys(MONSTERS).length, "monsters and", questEngine.quests.length, "quest");
+requestAnimationFrame(function tick() { ctx.clearRect(0, 0, 320, 200); requestAnimationFrame(tick); });
+</script>
